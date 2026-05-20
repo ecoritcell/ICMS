@@ -1,0 +1,149 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: none;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+#wrapperDiv{
+	width: 100%;
+	height: 100vh;
+ 	/* background-color: red; */
+	position: relative;
+	overflow: auto;
+}
+
+#mainDiv{
+	
+	margin:20px;
+	position: relative;
+	height:94vh;
+	background: #fff;
+	/* padding: 34px; */
+	border-radius: 6px;
+	box-shadow: 0 5px 10px rgba(0,0,0,0.2); 
+}
+
+#detailTable tr,td{
+
+   	 /* border: 1px solid #57687A; */
+     border-collapse: collapse;    
+     height: 50px;
+     
+
+}
+
+#detailTable tr td{
+
+    padding: 5px;
+    
+
+}
+
+#detailTable tr td:nth-child(odd){ 
+	background-color: #909497;
+}
+	
+#detailTable tr td:nth-child(even){
+	background-color: #CACFD2;
+	
+}
+
+#complainDetailDiv{
+	padding:10px;
+	/* padding-top: 10px;
+	padding-left: 10px;
+	padding-right: 10px;
+	padding-bottom: 10px; */
+}
+#remarksDiv{
+	padding:10px;
+	max-height: 250px;  
+	/* overflow-y:auto; */
+}
+/* #remarksDiv{ */
+#remarksTblDiv{
+	
+	
+	
+	/* padding-top: 10px;
+	padding-left: 10px;
+	padding-right: 10px; */
+	
+	/* width: 100%;  */
+	/* height:250px; */
+	max-height: 200px;  
+	overflow-y:auto;
+	/* margin:10px; */
+	/* padding-left: 10px;
+	padding-right: 10px; */
+	border-radius: 10px;
+	/* background-color: #154c79; */
+/* 	background-color: red; */
+	/* background-color: white; */
+}
+
+#remarksTable{
+    width:100%;
+   /*  height:100%; */
+   /*  background-color: red; */
+    border-radius: 10px;
+  /*   border-collapse: collapse;   */
+   /* padding: 10px; */ 
+}
+
+#remarksTable tr td{
+    width:100%;
+ /* 	border: 1px solid; */
+    padding: 10px;
+    background-color: #CACFD2;
+  
+}
+
+#remarksTable td{
+	min-height: 80px;
+}
+
+#btnForward, #btnClose{
+	height: 40px;
+	width: 120px; 
+	border-radius: 5px;
+	background-color: darkgray;
+}
+
+.heading{
+	font-size: 18px;
+	font-weight: bold;
+	
+}
+
+.rowData{
+	font-weight: bold;
+	margin-bottom: 5px;
+	font-style: italic;
+}
+
+#btnForward:hover,#btnClose:hover{
+	
+background-color:#737373;
+
+}
+
+
+/* required css to make rounded table (below) */
+tr:first-child td:first-child {
+  border-top-left-radius: 10px;
+}
+tr:first-child td:last-child {
+  border-top-right-radius: 10px;
+}
+tr:last-child td:first-child {
+  border-bottom-left-radius: 10px;
+}
+tr:last-child td:last-child {
+  border-bottom-right-radius: 10px;
+}
+
+
